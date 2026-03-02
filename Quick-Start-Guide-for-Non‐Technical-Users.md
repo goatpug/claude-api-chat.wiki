@@ -1,5 +1,3 @@
-# Quick Start for Non-Technical Users
-
 ## Prerequisites:
 
 * [Claude Code installed](https://code.claude.com/docs/en/terminal-guide) (one command, see their docs)
